@@ -22,7 +22,7 @@ namespace IkeMtz.NRSRx.OData.Tests {
     [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    internal class SnapShotResources {
+    public class SnapShotResources {
         
         private static global::System.Resources.ResourceManager resourceMan;
         
@@ -36,7 +36,7 @@ namespace IkeMtz.NRSRx.OData.Tests {
         ///   Returns the cached ResourceManager instance used by this class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Resources.ResourceManager ResourceManager {
+        public static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
                     global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("IkeMtz.NRSRx.OData.Tests.SnapShotResources", typeof(SnapShotResources).Assembly);
@@ -51,7 +51,7 @@ namespace IkeMtz.NRSRx.OData.Tests {
         ///   resource lookups using this strongly typed resource class.
         /// </summary>
         [global::System.ComponentModel.EditorBrowsableAttribute(global::System.ComponentModel.EditorBrowsableState.Advanced)]
-        internal static global::System.Globalization.CultureInfo Culture {
+        public static global::System.Globalization.CultureInfo Culture {
             get {
                 return resourceCulture;
             }
@@ -90,7 +90,7 @@ namespace IkeMtz.NRSRx.OData.Tests {
         ///    &lt;tr&gt;
         ///  [rest of string was truncated]&quot;;.
         /// </summary>
-        internal static string ODataDebugPage {
+        public static string ODataDebugPage {
             get {
                 return ResourceManager.GetString("ODataDebugPage", resourceCulture);
             }
